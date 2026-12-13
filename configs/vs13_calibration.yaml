@@ -1,0 +1,55 @@
+# VS13 Speed Benchmark Calibration and Evaluation Configuration
+dataset_name: "VS13"
+video_path: "data/VS13/session_01.mp4"
+metadata_path: "data/VS13/session_01_meta.json"
+output_dir: "output/vs13_evaluation"
+
+camera:
+  fps: 25.0
+  resolution:
+    width: 1920
+    height: 1080
+
+calibration:
+  # 4 image points [x, y] in pixels on the road plane quad
+  src_points:
+    - [612.0, 420.0]
+    - [1310.0, 420.0]
+    - [1680.0, 950.0]
+    - [240.0, 950.0]
+
+  # 4 real-world metric points [x, y] in meters corresponding to src_points
+  dst_points:
+    - [0.0, 0.0]
+    - [15.0, 0.0]
+    - [15.0, 60.0]
+    - [0.0, 60.0]
+
+  # Road geometry
+  lane_width_meters: 3.75
+  num_lanes: 4
+  measurement_distance_meters: 60.0
+
+counting_lines:
+  - id: "line_entry"
+    name: "Speed Zone Entry"
+    points:
+      - [400, 500]
+      - [1520, 500]
+    direction: [0.0, 1.0]
+  - id: "line_exit"
+    name: "Speed Zone Exit"
+    points:
+      - [260, 900]
+      - [1660, 900]
+    direction: [0.0, 1.0]
+
+speed_metrics:
+  max_allowable_speed_kmh: 220.0
+  min_track_duration_frames: 10
+  kalman_measurement_noise: 1.0
+  kalman_process_noise: 0.1
+  error_tolerances_kmh:
+    - 3.0
+    - 5.0
+    - 10.0

@@ -1,0 +1,26 @@
+video_info: {source: default, width: 1280, height: 720, fps: 30.0}
+homography:
+  image_points:
+  - [486, 251]
+  - [793, 251]
+  - [1088, 648]
+  - [192, 648]
+  world_points:
+  - [0.0, 0.0]
+  - [3.5, 0.0]
+  - [3.5, 25.0]
+  - [0.0, 25.0]
+  road_width_meters: 3.5
+  road_length_meters: 25.0
+counting_lines:
+- id: line_1
+  name: Downstream
+  point1: [200, 420]
+  point2: [1080, 420]
+  direction: any
+- id: line_2
+  name: Upstream
+  point1: [150, 560]
+  point2: [1120, 560]
+  direction: any
+ignore_polygons: []

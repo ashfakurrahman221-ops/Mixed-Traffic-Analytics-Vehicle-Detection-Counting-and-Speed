@@ -1,0 +1,27 @@
+path: C:\Users\USER\Documents\Computer_vision_Project\configs
+train: C:\Users\USER\Documents\Computer_vision_Project\data\dhaka_ai\train.txt
+val: C:\Users\USER\Documents\Computer_vision_Project\data\dhaka_ai\val.txt
+test: C:\Users\USER\Documents\Computer_vision_Project\data\dhaka_ai\test.txt
+nc: 21
+names:
+  0: ambulance
+  1: army_vehicle
+  2: auto_rickshaw
+  3: bicycle
+  4: bus
+  5: car
+  6: garbagevan
+  7: human_hauler
+  8: minibus
+  9: minivan
+  10: motorbike
+  11: pickup
+  12: policecar
+  13: rickshaw
+  14: scooter
+  15: suv
+  16: taxi
+  17: three_wheelers
+  18: truck
+  19: van
+  20: wheelbarrow

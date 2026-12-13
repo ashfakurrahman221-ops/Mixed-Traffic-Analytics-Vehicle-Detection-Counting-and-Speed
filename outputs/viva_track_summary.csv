@@ -1,0 +1,6 @@
+track_id,vehicle_class,first_frame,last_frame,first_timestamp_sec,last_timestamp_sec,duration_sec,avg_speed_kmh,max_speed_kmh,total_distance_meters,crossed_lines,counted
+1,car,0,76,0.0,2.53,2.53,0.0,0.0,0.0,viva_line_1,yes
+2,bus,0,89,0.0,2.97,2.97,0.0,0.0,0.0,viva_line_1,yes
+3,auto rickshaw,0,85,0.0,2.83,2.83,0.0,0.0,0.0,,no
+4,motorbike,0,53,0.0,1.77,1.77,0.0,0.0,0.0,viva_line_1,yes
+5,motorbike,60,89,2.0,2.97,0.97,0.0,0.0,0.0,,no

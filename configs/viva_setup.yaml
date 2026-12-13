@@ -1,0 +1,105 @@
+input_video: data/input_traffic.mp4
+output_video: output/annotated_traffic.mp4
+output_dir: output
+export_csv: true
+export_charts: true
+device: cpu
+detector:
+  model_path: weights/yolov8n_dhaka.pt
+  confidence_threshold: 0.35
+  iou_threshold: 0.45
+  device: cpu
+  input_size: 640
+  mock_mode: false
+  classes:
+  - ambulance
+  - army_vehicle
+  - auto_rickshaw
+  - bicycle
+  - bus
+  - car
+  - garbagevan
+  - human_hauler
+  - minibus
+  - minivan
+  - motorbike
+  - pickup
+  - policecar
+  - rickshaw
+  - scooter
+  - suv
+  - taxi
+  - three_wheelers
+  - truck
+  - van
+  - wheelbarrow
+tracker:
+  tracker_type: bytetrack
+  track_thresh: 0.45
+  high_thresh: 0.6
+  match_thresh: 0.7
+  track_buffer: 30
+  min_box_area: 150.0
+  frame_rate: 30
+  majority_vote_window: 15
+counting_lines:
+- id: viva_line_1
+  name: Viva Counting Line
+  point1:
+  - 300
+  - 400
+  point2:
+  - 900
+  - 400
+  direction: both
+ignore_polygons:
+- - - 0
+    - 0
+  - - 1280
+    - 0
+  - - 1280
+    - 200
+  - - 0
+    - 200
+speed_calibration:
+  enabled: true
+  fps: 30.0
+  src_points:
+  - - 450.0
+    - 300.0
+  - - 830.0
+    - 300.0
+  - - 1150.0
+    - 650.0
+  - - 130.0
+    - 650.0
+  dst_points:
+  - - 0.0
+    - 0.0
+  - - 12.0
+    - 0.0
+  - - 12.0
+    - 40.0
+  - - 0.0
+    - 40.0
+  homography_matrix: null
+  min_track_length: 5
+  smoothing_window: 5
+  max_speed_kmh: 180.0
+visualizer:
+  draw_boxes: true
+  draw_ids: true
+  draw_labels: true
+  draw_speeds: true
+  draw_trails: true
+  draw_lines: true
+  draw_dashboard: true
+  trail_length: 25
+  font_scale: 0.6
+  thickness: 2
+baseline:
+  history: 500
+  var_threshold: 25.0
+  detect_shadows: true
+  min_contour_area: 400.0
+  morph_kernel_size: 5

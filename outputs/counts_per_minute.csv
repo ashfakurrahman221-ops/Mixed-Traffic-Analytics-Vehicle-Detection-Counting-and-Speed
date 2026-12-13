@@ -1,0 +1,9 @@
+minute,total_count,in_downstream,out_upstream,class_breakdown
+1,110,30,80,car:86; bus:18; truck:5; motorbike:1
+2,22,8,14,car:12; bus:1; motorbike:7; truck:2
+3,175,94,81,car:139; truck:17; motorbike:8; bus:11
+4,177,95,82,car:140; truck:18; motorbike:8; bus:11
+5,180,94,86,car:143; motorbike:9; truck:17; bus:11
+6,175,95,80,car:139; truck:17; bus:11; motorbike:8
+7,181,98,83,car:143; truck:19; bus:11; motorbike:8
+8,90,52,38,car:69; truck:12; bus:9

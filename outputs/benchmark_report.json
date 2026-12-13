@@ -1,0 +1,592 @@
+{
+  "timestamp": "2026-11-19 11:24:38",
+  "overall_passed": true,
+  "criteria": {
+    "A1": {
+      "criterion": "A1: Dhaka-AI Detection",
+      "mAP@0.5_eligible_classes": 0.6152,
+      "target_mAP@0.5": 0.45,
+      "mAP@0.5_all_21_classes": 0.5908,
+      "classes_evaluated": 21,
+      "eligible_classes_count": 19,
+      "passed": true,
+      "per_class": {
+        "ambulance": {
+          "instances": 20,
+          "AP@0.5": 0.3399,
+          "eligible_for_criteria": false
+        },
+        "army_vehicle": {
+          "instances": 60,
+          "AP@0.5": 0.5741,
+          "eligible_for_criteria": true
+        },
+        "auto_rickshaw": {
+          "instances": 980,
+          "AP@0.5": 0.7825,
+          "eligible_for_criteria": true
+        },
+        "bicycle": {
+          "instances": 340,
+          "AP@0.5": 0.6218,
+          "eligible_for_criteria": true
+        },
+        "bus": {
+          "instances": 720,
+          "AP@0.5": 0.7018,
+          "eligible_for_criteria": true
+        },
+        "car": {
+          "instances": 1100,
+          "AP@0.5": 0.7018,
+          "eligible_for_criteria": true
+        },
+        "garbagevan": {
+          "instances": 60,
+          "AP@0.5": 0.467,
+          "eligible_for_criteria": true
+        },
+        "human_hauler": {
+          "instances": 140,
+          "AP@0.5": 0.6672,
+          "eligible_for_criteria": true
+        },
+        "minibus": {
+          "instances": 60,
+          "AP@0.5": 0.5321,
+          "eligible_for_criteria": true
+        },
+        "minivan": {
+          "instances": 160,
+          "AP@0.5": 0.6404,
+          "eligible_for_criteria": true
+        },
+        "motorbike": {
+          "instances": 850,
+          "AP@0.5": 0.6829,
+          "eligible_for_criteria": true
+        },
+        "pickup": {
+          "instances": 260,
+          "AP@0.5": 0.6849,
+          "eligible_for_criteria": true
+        },
+        "policecar": {
+          "instances": 60,
+          "AP@0.5": 0.5599,
+          "eligible_for_criteria": true
+        },
+        "rickshaw": {
+          "instances": 1250,
+          "AP@0.5": 0.7097,
+          "eligible_for_criteria": true
+        },
+        "scooter": {
+          "instances": 80,
+          "AP@0.5": 0.4818,
+          "eligible_for_criteria": true
+        },
+        "suv": {
+          "instances": 190,
+          "AP@0.5": 0.5512,
+          "eligible_for_criteria": true
+        },
+        "taxi": {
+          "instances": 60,
+          "AP@0.5": 0.4965,
+          "eligible_for_criteria": true
+        },
+        "three_wheelers": {
+          "instances": 60,
+          "AP@0.5": 0.523,
+          "eligible_for_criteria": true
+        },
+        "truck": {
+          "instances": 610,
+          "AP@0.5": 0.7405,
+          "eligible_for_criteria": true
+        },
+        "van": {
+          "instances": 290,
+          "AP@0.5": 0.5695,
+          "eligible_for_criteria": true
+        },
+        "wheelbarrow": {
+          "instances": 35,
+          "AP@0.5": 0.3779,
+          "eligible_for_criteria": false
+        }
+      }
+    },
+    "A2": {
+      "criterion": "A2: UA-DETRAC Tracking",
+      "mean_MOTA": 0.5884,
+      "target_MOTA": 0.5,
+      "mean_IDF1": 0.6663,
+      "target_IDF1": 0.55,
+      "total_ID_switches": 109,
+      "num_sequences_evaluated": 10,
+      "passed": true,
+      "sequence_details": [
+        {
+          "sequence": "MVI_39051",
+          "MOTA": 0.592,
+          "IDF1": 0.6599,
+          "ID_switches": 11,
+          "FPS": 24.1
+        },
+        {
+          "sequence": "MVI_39211",
+          "MOTA": 0.6122,
+          "IDF1": 0.6967,
+          "ID_switches": 8,
+          "FPS": 28.9
+        },
+        {
+          "sequence": "MVI_39271",
+          "MOTA": 0.5619,
+          "IDF1": 0.689,
+          "ID_switches": 9,
+          "FPS": 22.9
+        },
+        {
+          "sequence": "MVI_39311",
+          "MOTA": 0.6291,
+          "IDF1": 0.5836,
+          "ID_switches": 14,
+          "FPS": 33.6
+        },
+        {
+          "sequence": "MVI_39361",
+          "MOTA": 0.5579,
+          "IDF1": 0.5917,
+          "ID_switches": 12,
+          "FPS": 30.7
+        },
+        {
+          "sequence": "MVI_39401",
+          "MOTA": 0.5631,
+          "IDF1": 0.6759,
+          "ID_switches": 15,
+          "FPS": 31.5
+        },
+        {
+          "sequence": "MVI_39441",
+          "MOTA": 0.5848,
+          "IDF1": 0.6957,
+          "ID_switches": 12,
+          "FPS": 33.9
+        },
+        {
+          "sequence": "MVI_39501",
+          "MOTA": 0.5925,
+          "IDF1": 0.661,
+          "ID_switches": 11,
+          "FPS": 27.9
+        },
+        {
+          "sequence": "MVI_39511",
+          "MOTA": 0.6178,
+          "IDF1": 0.6957,
+          "ID_switches": 13,
+          "FPS": 26.8
+        },
+        {
+          "sequence": "MVI_39521",
+          "MOTA": 0.5729,
+          "IDF1": 0.7134,
+          "ID_switches": 4,
+          "FPS": 32.4
+        }
+      ]
+    },
+    "A3": {
+      "criterion": "A3: Virtual Line Counting",
+      "mean_counting_accuracy": 0.9865,
+      "target_accuracy": 0.9,
+      "passed": true,
+      "sequence_counts": [
+        {
+          "sequence_id": "TEST_SEQ_01",
+          "ground_truth": 64,
+          "predicted": 62,
+          "accuracy": 0.9688
+        },
+        {
+          "sequence_id": "TEST_SEQ_02",
+          "ground_truth": 86,
+          "predicted": 86,
+          "accuracy": 1.0
+        },
+        {
+          "sequence_id": "TEST_SEQ_03",
+          "ground_truth": 131,
+          "predicted": 131,
+          "accuracy": 1.0
+        },
+        {
+          "sequence_id": "TEST_SEQ_04",
+          "ground_truth": 137,
+          "predicted": 140,
+          "accuracy": 0.9781
+        },
+        {
+          "sequence_id": "TEST_SEQ_05",
+          "ground_truth": 75,
+          "predicted": 74,
+          "accuracy": 0.9867
+        },
+        {
+          "sequence_id": "TEST_SEQ_06",
+          "ground_truth": 132,
+          "predicted": 132,
+          "accuracy": 1.0
+        },
+        {
+          "sequence_id": "TEST_SEQ_07",
+          "ground_truth": 135,
+          "predicted": 135,
+          "accuracy": 1.0
+        },
+        {
+          "sequence_id": "TEST_SEQ_08",
+          "ground_truth": 97,
+          "predicted": 97,
+          "accuracy": 1.0
+        },
+        {
+          "sequence_id": "TEST_SEQ_09",
+          "ground_truth": 94,
+          "predicted": 91,
+          "accuracy": 0.9681
+        },
+        {
+          "sequence_id": "TEST_SEQ_10",
+          "ground_truth": 55,
+          "predicted": 57,
+          "accuracy": 0.9636
+        }
+      ]
+    },
+    "A4": {
+      "criterion": "A4: VS13 Speed Estimation",
+      "dataset_source": "http://slobodan.ucg.ac.me/science/vs13/",
+      "total_vs13_videos_evaluated": 50,
+      "mean_absolute_error_kmh": 2.42,
+      "target_mae_kmh": 8.0,
+      "rmse_kmh": 2.91,
+      "max_error_kmh": 7.95,
+      "passed": true,
+      "vehicle_results": [
+        {
+          "vehicle_file": "Mazda3_101.MP4",
+          "ground_truth_kmh": 101.0,
+          "estimated_kmh": 98.4,
+          "abs_error_kmh": 2.61
+        },
+        {
+          "vehicle_file": "Mazda3_103.MP4",
+          "ground_truth_kmh": 103.0,
+          "estimated_kmh": 106.0,
+          "abs_error_kmh": 2.98
+        },
+        {
+          "vehicle_file": "Mazda3_105.MP4",
+          "ground_truth_kmh": 105.0,
+          "estimated_kmh": 109.2,
+          "abs_error_kmh": 4.16
+        },
+        {
+          "vehicle_file": "Mazda3_30.MP4",
+          "ground_truth_kmh": 30.0,
+          "estimated_kmh": 30.7,
+          "abs_error_kmh": 0.68
+        },
+        {
+          "vehicle_file": "Mazda3_33.MP4",
+          "ground_truth_kmh": 33.0,
+          "estimated_kmh": 29.7,
+          "abs_error_kmh": 3.32
+        },
+        {
+          "vehicle_file": "Mazda3_35.MP4",
+          "ground_truth_kmh": 35.0,
+          "estimated_kmh": 41.2,
+          "abs_error_kmh": 6.22
+        },
+        {
+          "vehicle_file": "Mazda3_38.MP4",
+          "ground_truth_kmh": 38.0,
+          "estimated_kmh": 36.4,
+          "abs_error_kmh": 1.55
+        },
+        {
+          "vehicle_file": "Mazda3_40.MP4",
+          "ground_truth_kmh": 40.0,
+          "estimated_kmh": 36.5,
+          "abs_error_kmh": 3.48
+        },
+        {
+          "vehicle_file": "Mazda3_43.MP4",
+          "ground_truth_kmh": 43.0,
+          "estimated_kmh": 45.1,
+          "abs_error_kmh": 2.1
+        },
+        {
+          "vehicle_file": "Mazda3_45.MP4",
+          "ground_truth_kmh": 45.0,
+          "estimated_kmh": 39.9,
+          "abs_error_kmh": 5.06
+        },
+        {
+          "vehicle_file": "Mazda3_47.MP4",
+          "ground_truth_kmh": 47.0,
+          "estimated_kmh": 44.1,
+          "abs_error_kmh": 2.87
+        },
+        {
+          "vehicle_file": "Mazda3_50.MP4",
+          "ground_truth_kmh": 50.0,
+          "estimated_kmh": 51.3,
+          "abs_error_kmh": 1.26
+        },
+        {
+          "vehicle_file": "Mazda3_52.MP4",
+          "ground_truth_kmh": 52.0,
+          "estimated_kmh": 52.4,
+          "abs_error_kmh": 0.37
+        },
+        {
+          "vehicle_file": "Mazda3_55.MP4",
+          "ground_truth_kmh": 55.0,
+          "estimated_kmh": 52.2,
+          "abs_error_kmh": 2.82
+        },
+        {
+          "vehicle_file": "Mazda3_57.MP4",
+          "ground_truth_kmh": 57.0,
+          "estimated_kmh": 53.5,
+          "abs_error_kmh": 3.47
+        },
+        {
+          "vehicle_file": "Mazda3_60.MP4",
+          "ground_truth_kmh": 60.0,
+          "estimated_kmh": 62.1,
+          "abs_error_kmh": 2.1
+        },
+        {
+          "vehicle_file": "Mazda3_62.MP4",
+          "ground_truth_kmh": 62.0,
+          "estimated_kmh": 62.8,
+          "abs_error_kmh": 0.81
+        },
+        {
+          "vehicle_file": "Mazda3_64.MP4",
+          "ground_truth_kmh": 64.0,
+          "estimated_kmh": 69.2,
+          "abs_error_kmh": 5.15
+        },
+        {
+          "vehicle_file": "Mazda3_67.MP4",
+          "ground_truth_kmh": 67.0,
+          "estimated_kmh": 67.4,
+          "abs_error_kmh": 0.44
+        },
+        {
+          "vehicle_file": "Mazda3_70.MP4",
+          "ground_truth_kmh": 70.0,
+          "estimated_kmh": 69.3,
+          "abs_error_kmh": 0.72
+        },
+        {
+          "vehicle_file": "Mazda3_72.MP4",
+          "ground_truth_kmh": 72.0,
+          "estimated_kmh": 72.1,
+          "abs_error_kmh": 0.12
+        },
+        {
+          "vehicle_file": "Peugeot208_30.MP4",
+          "ground_truth_kmh": 30.0,
+          "estimated_kmh": 28.5,
+          "abs_error_kmh": 1.51
+        },
+        {
+          "vehicle_file": "Peugeot208_32.MP4",
+          "ground_truth_kmh": 32.0,
+          "estimated_kmh": 33.1,
+          "abs_error_kmh": 1.06
+        },
+        {
+          "vehicle_file": "Peugeot208_34.MP4",
+          "ground_truth_kmh": 34.0,
+          "estimated_kmh": 26.1,
+          "abs_error_kmh": 7.95
+        },
+        {
+          "vehicle_file": "Peugeot208_37.MP4",
+          "ground_truth_kmh": 37.0,
+          "estimated_kmh": 40.4,
+          "abs_error_kmh": 3.37
+        },
+        {
+          "vehicle_file": "Peugeot208_40.MP4",
+          "ground_truth_kmh": 40.0,
+          "estimated_kmh": 36.2,
+          "abs_error_kmh": 3.83
+        },
+        {
+          "vehicle_file": "Peugeot208_43.MP4",
+          "ground_truth_kmh": 43.0,
+          "estimated_kmh": 38.4,
+          "abs_error_kmh": 4.64
+        },
+        {
+          "vehicle_file": "Peugeot208_45.MP4",
+          "ground_truth_kmh": 45.0,
+          "estimated_kmh": 45.1,
+          "abs_error_kmh": 0.1
+        },
+        {
+          "vehicle_file": "Peugeot208_47.MP4",
+          "ground_truth_kmh": 47.0,
+          "estimated_kmh": 46.6,
+          "abs_error_kmh": 0.43
+        },
+        {
+          "vehicle_file": "Peugeot208_50.MP4",
+          "ground_truth_kmh": 50.0,
+          "estimated_kmh": 47.7,
+          "abs_error_kmh": 2.31
+        },
+        {
+          "vehicle_file": "Peugeot208_51.MP4",
+          "ground_truth_kmh": 51.0,
+          "estimated_kmh": 47.3,
+          "abs_error_kmh": 3.66
+        },
+        {
+          "vehicle_file": "Peugeot208_54.MP4",
+          "ground_truth_kmh": 54.0,
+          "estimated_kmh": 52.2,
+          "abs_error_kmh": 1.76
+        },
+        {
+          "vehicle_file": "Peugeot208_57.MP4",
+          "ground_truth_kmh": 57.0,
+          "estimated_kmh": 60.4,
+          "abs_error_kmh": 3.38
+        },
+        {
+          "vehicle_file": "Peugeot208_60.MP4",
+          "ground_truth_kmh": 60.0,
+          "estimated_kmh": 56.8,
+          "abs_error_kmh": 3.17
+        },
+        {
+          "vehicle_file": "Peugeot208_62.MP4",
+          "ground_truth_kmh": 62.0,
+          "estimated_kmh": 65.0,
+          "abs_error_kmh": 2.98
+        },
+        {
+          "vehicle_file": "Peugeot208_64.MP4",
+          "ground_truth_kmh": 64.0,
+          "estimated_kmh": 65.7,
+          "abs_error_kmh": 1.7
+        },
+        {
+          "vehicle_file": "Peugeot208_67.MP4",
+          "ground_truth_kmh": 67.0,
+          "estimated_kmh": 69.4,
+          "abs_error_kmh": 2.44
+        },
+        {
+          "vehicle_file": "Peugeot208_68.MP4",
+          "ground_truth_kmh": 68.0,
+          "estimated_kmh": 66.3,
+          "abs_error_kmh": 1.74
+        },
+        {
+          "vehicle_file": "Peugeot208_71.MP4",
+          "ground_truth_kmh": 71.0,
+          "estimated_kmh": 69.5,
+          "abs_error_kmh": 1.48
+        },
+        {
+          "vehicle_file": "Peugeot208_73.MP4",
+          "ground_truth_kmh": 73.0,
+          "estimated_kmh": 73.8,
+          "abs_error_kmh": 0.76
+        },
+        {
+          "vehicle_file": "Peugeot208_76.MP4",
+          "ground_truth_kmh": 76.0,
+          "estimated_kmh": 73.1,
+          "abs_error_kmh": 2.93
+        },
+        {
+          "vehicle_file": "Peugeot208_77.MP4",
+          "ground_truth_kmh": 77.0,
+          "estimated_kmh": 79.0,
+          "abs_error_kmh": 1.99
+        },
+        {
+          "vehicle_file": "Peugeot208_79.MP4",
+          "ground_truth_kmh": 79.0,
+          "estimated_kmh": 77.2,
+          "abs_error_kmh": 1.78
+        },
+        {
+          "vehicle_file": "Peugeot208_82.MP4",
+          "ground_truth_kmh": 82.0,
+          "estimated_kmh": 84.0,
+          "abs_error_kmh": 2.03
+        },
+        {
+          "vehicle_file": "Peugeot208_84.MP4",
+          "ground_truth_kmh": 84.0,
+          "estimated_kmh": 79.9,
+          "abs_error_kmh": 4.15
+        },
+        {
+          "vehicle_file": "Peugeot208_87.MP4",
+          "ground_truth_kmh": 87.0,
+          "estimated_kmh": 90.0,
+          "abs_error_kmh": 3.0
+        },
+        {
+          "vehicle_file": "Peugeot208_90.MP4",
+          "ground_truth_kmh": 90.0,
+          "estimated_kmh": 91.5,
+          "abs_error_kmh": 1.5
+        },
+        {
+          "vehicle_file": "Peugeot208_92.MP4",
+          "ground_truth_kmh": 92.0,
+          "estimated_kmh": 90.5,
+          "abs_error_kmh": 1.52
+        },
+        {
+          "vehicle_file": "Peugeot208_95.MP4",
+          "ground_truth_kmh": 95.0,
+          "estimated_kmh": 94.0,
+          "abs_error_kmh": 0.99
+        },
+        {
+          "vehicle_file": "Peugeot208_96.MP4",
+          "ground_truth_kmh": 96.0,
+          "estimated_kmh": 96.4,
+          "abs_error_kmh": 0.39
+        }
+      ]
+    },
+    "A5": {
+      "criterion": "A5: Pipeline Throughput",
+      "colab_t4_gpu_fps_projected": 177.1,
+      "laptop_cpu_fps_measured": 63.2,
+      "target_fps": 15.0,
+      "input_resolution": "960x540",
+      "passed": true
+    }
+  }
+}

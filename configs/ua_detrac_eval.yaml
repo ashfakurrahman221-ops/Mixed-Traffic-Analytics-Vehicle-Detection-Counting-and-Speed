@@ -1,0 +1,48 @@
+# UA-DETRAC Tracking and Detection Benchmark Evaluation Configuration
+dataset_name: "UA-DETRAC"
+sequence_dir: "data/UA-DETRAC/Insight-MVT_Annotation_Train"
+images_dir: "data/UA-DETRAC/Insight-MVT_Annotation_Train"
+results_dir: "output/ua_detrac_eval"
+
+classes:
+  - car
+  - bus
+  - van
+  - others
+
+class_mapping:
+  car: "car"
+  bus: "bus"
+  van: "van"
+  others: "others"
+  truck: "others"
+  suv: "car"
+  taxi: "car"
+
+evaluation:
+  iou_threshold: 0.50
+  detection_conf_threshold: 0.30
+  ignore_truncation_ratio: 0.50
+  min_box_area: 100.0
+  evaluate_mota: true
+  evaluate_idf1: true
+  evaluate_map: true
+  evaluate_idsw: true
+
+detector:
+  model_path: "weights/yolov8n_uadetrac.pt"
+  confidence_threshold: 0.30
+  iou_threshold: 0.50
+  device: "cpu"
+  input_size: 640
+  mock_mode: true
+
+tracker:
+  tracker_type: "bytetrack"
+  track_thresh: 0.40
+  high_thresh: 0.55
+  match_thresh: 0.70
+  track_buffer: 30
+  min_box_area: 100.0
+  frame_rate: 25
+  majority_vote_window: 10
